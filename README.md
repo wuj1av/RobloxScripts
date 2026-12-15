@@ -4,4 +4,8 @@
 
 ## Основной список
 + `OldTopbar.lua`
-+ `SimpleChatUnlocker.lua` (W.I.P)
++ `SimpleChatUnlocker.lua`
+
+# ДИСКЛЕЙМЕР
+Повторяю 2 раз:
+Проект я делаю в образовательных целях и нацеляюсь больше всего на Studio.
